@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">DACE<span></span></a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                ≡
+            </button>
+
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="intro">WELCOME TO MY DIGITAL SPACE</p>
+
+            <h1> Hello, I'm <span>Dace</span></h1>
+
+            <h2 class="typing-heading">
+                I'm a <span id="typing-text">Technology Enthusiast</span><span class="cursor">|</span>
+            </h2>
+
+            <p class="description">
+                A curious individual passionate about technology,
+                innovation and continuous learning.
+                Exploring ideas and turning curiosity into possibilities.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#about" class="btn">Discover More</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+
+        </div>
+
+        <div class="hero-card ">
+            <div class="avatar">
+                <img src="./images/dace.jpg.jpg" alt="Portrait of Dace">
+            </div>
+            <h3>Dace</h3>
+            <p>Think. Learn. Create.</p>
+            <div class="status">
+                <span></span> Always learning
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section ">
+        <p class="section-label">GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+
+        <p class="section-description">
+            I'm Dace, a technology enthusiast who enjoys discovering
+            how technology works and how it can solve real-world
+            problems.
+        </p>
+
+        <p>
+            I believe that learning never stops. I'm interested in
+            innovation, programming, digital solutions and exploring
+            new opportunities in the technology world.
+        </p>
+
+        <div class="tag-list">
+            <span class="tag">Innovation</span>
+            <span class="tag">Programming</span>
+            <span class="tag">Digital Solutions</span>
+            <span class="tag">Continuous Learning</span>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section ">
+        <p class="section-label">WHAT I EXPLORE</p>
+        <h2>My <span>Interests</span></h2>
+
+        <div class="card-grid">
+
+            <div class="info-card">
+                <div class="card-icon">⌨</div>
+                <h3>Programming</h3>
+                <p>Exploring Python, HTML, CSS and JavaScript.</p>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">⇝</div>
+                <h3>Technology</h3>
+                <p>Discovering emerging technologies and digital tools.</p>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">&#10022;</div>
+                <h3>Innovation</h3>
+                <p>Finding creative ways to approach problems.</p>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">↗</div>
+                <h3>Continuous Learning</h3>
+                <p>Building knowledge through practice and curiosity.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section ">
+        <p class="section-label">MY WORK</p>
+        <h2>Featured <span>Projects</span></h2>
+
+        <div class="card-grid">
+
+            <article class="project-card">
+                <div class="project-number">01</div>
+                <h3>Smart Quiz Game</h3>
+                <p>
+                    An interactive quiz application built with Python
+                    exploring questions, scoring and user interaction.
+                </p>
+                <div class="tag-list">
+                    <span class="tag">Python</span>
+                </div>
+                <div class="project-links">
+                    <a href="#" class="project-link">View Code</a>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-number">02</div>
+                <h3>Personal Website</h3>
+                <p>
+                    My own digital space to share my interests,
+                    development, journey and future projects.
+                </p>
+                <div class="tag-list">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+                <div class="project-links">
+                    <a href="#" class="project-link">View Code</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section ">
+        <p class="section-label">LET'S CONNECT</p>
+        <h2>Get In <span>Touch</span></h2>
+        <p class="section-description">
+            Have an idea, opportunity or interesting project?
+            I'd love to connect and exchange ideas.
+        </p>
+
+    <form class="contact-form" action="https://formspree.io/f/xeakrlbl" method="POST">
+        <label for="contact-name">Name</label>
+        <input type="text" id="contact-name" name="name" required>
+
+        <label for="contact-email">Email</label>
+        <input type="email" id="contact-email" name="email" required>
+
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" name="message" rows="5" required></textarea>
+
+        <input type="text" name="__gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+        <button type="submit" class="btn">Send Message</button>
+
+        <p id="form-status" class="form-status"></p>
+    </form>
+
+    <p class="contact-alt">
+        Prefer email? <a href="mailto:daceezra@gmail.com">daceezra2@gmail.com</a>
+    </p>
+    </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© <span id="2026"></span> Dace. Built with curiosity.</p>
+        <a href="#home">Back to top ⬆</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
