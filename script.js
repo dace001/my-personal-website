@@ -73,7 +73,7 @@ const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => {
         if (entry.isIntersecting) {
             entry.target.classList.add("visible")
-            observer.mobserve(entry.target);
+            observer.unobserve(entry.target);
         }
     })
 })
@@ -83,9 +83,9 @@ document.querySelectorAll(".reveal").forEach(element => {
 })
 
 // COPYRIGHT 2026
-const year = document.getElementById("2026");
+const year = document.getElementById("year");
 
-if (2026) {
+if (year) {
     year.textContent = new Date().getFullYear();
 }
 
@@ -118,7 +118,7 @@ if (contactForm && formStatus) {
                 formStatus.classList.add("error");
             }
         } catch (error) {
-            formStatus.textContent = "Network error. Please chech your connection and try again";
+            formStatus.textContent = "Network error. Please check your connection and try again";
             formStatus.classList.add("error");
         }
 
