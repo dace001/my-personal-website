@@ -20,6 +20,16 @@
     <meta property="og:image" content="https://dace001.github.io/my-personal-website/images/dace.jpg.jpg">
 
     <link rel="stylesheet" href="style.css">
+
+    <!-- GOOGLE ANALYTICS -->
+    <script async
+    src="https://www.googletagmanager.com/gtag/js?id=G-NYPF72P1T3"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-NYPF72P1T3');
+    </script>
 </head>
 
 <body>
@@ -40,6 +50,7 @@
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
+                <li><a href="projects.html">All Projects</a></li>
             </ul>
         </nav>
     </header>
@@ -66,7 +77,7 @@
             <div class="hero-buttons">
                 <a href="#about" class="btn">Discover More</a>
                 <a href="#contact" class="btn btn-outline">Contact Me</a>
-                <a href="dace-cv.pdf.pdf" class="btn-outline" download="Download CA"></a>
+                <a href="dace-cv.pdf.pdf" class="btn btn-outline" download>Download CV</a>
             </div>
 
         </div>
@@ -226,6 +237,48 @@
     </footer>
 
     <script src="script.js"></script>
-</body>
 
+<!-- DACE AI ASSISTANT -->
+<div id="dace-chatbot">
+
+    <button id="chat-toggle" aria-label="Open DACE AI Assistant">
+        <span>💬</span>
+    </button>
+
+    <div id="chat-window" class="chat-hidden">
+
+        <div class="chat-header">
+            <div>
+                <h3>DACE AI ASSISTANT</h3>
+                <small>Here to help you explore</small>
+            </div>
+
+            <button id="chat-close" aria-label="Close chat">
+                &times;
+            </button>
+        </div>
+
+        <div id="chat-messages">
+            <div class="bot-message">
+                Hello!👋 I'm DACE AI ,
+                Ask me anything about this portfolio,
+                its projects or technology.
+            </div>
+        </div>
+
+        <form id="chat-form">
+            <input
+                 type="text"
+                 id="chat-input"
+                 placeholder="Ask me something..."
+                 autocomplete="off"
+                 required
+            >
+
+            <button type="submit">Send</button>
+        </form>
+    </div>
+</div>
+<script src="chatbot.js"></script>
+</body>
 </html>
